@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: whatsapp-sme-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: PORT
+        value: 3000
+      - key: VERIFY_TOKEN
+        sync: false
+      - key: WHATSAPP_TOKEN
+        sync: false
+      - key: WHATSAPP_PHONE_NUMBER_ID
+        sync: false
+      - key: PAYSTACK_SECRET
+        sync: false
+      - key: BUSINESS_NAME
+        value: Your Shop Name
+      - key: CURRENCY
+        value: NGN
+      - key: DEFAULT_ORDER_AMOUNT
+        value: "5000"
+      - key: FAQ_TEXT
+        value: We sell quality products at fair prices. Delivery within Lagos takes 1-2 days.
